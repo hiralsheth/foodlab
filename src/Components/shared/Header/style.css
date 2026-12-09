@@ -15,7 +15,7 @@
 
 .header-logo_box {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: flex-start;
     align-items: center;
 }
@@ -25,17 +25,16 @@
     color: #018038;
 }
 
-.header-logo_box h1 {
-    font-size: 30px;
-    line-height: 30px;
-    margin: 0 10px;
-    color: #018038;
-    font-weight: 700;
-    font-family: 'Caveat', cursive;
+.header-logo_box img {
+    height: 40px;
 }
 
 /* Action box*/
-
+.header_actions{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
 .action-button.btn {
     margin: 0 10px;
     padding: 5px 20px;
